@@ -19,7 +19,7 @@ if(CMAKE_CXX_COMPILER_ID STREQUAL "GNU" AND CMAKE_CXX_COMPILER_VERSION VERSION_L
   set(CMAKE_THREAD_LIBS_INIT "-lpthread" CACHE STRING "Force pthread linking for GCC < 10")
 endif()
 FetchContent_MakeAvailable(llvm)
-xpExternPackage(EXE_PATH ${CMAKE_INSTALL_BINDIR}/clang-format
+xpExternPackage(EXE clang-format
   COMPONENT xpro BASE v0 XPDIFF "fetch"
   WEB "https://clang.llvm.org/docs/ClangFormat.html" UPSTREAM "github.com/llvm/llvm-project"
   DESC "used to format C/C++/Java/JavaScript/JSON/Objective-C/Protobuf/C# code (clang/tools/clang-format in upstream repo)"
